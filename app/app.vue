@@ -6,6 +6,10 @@ const config = useRuntimeConfig()
 
 // add Google Fonts Work Sans
 useHead({
+  title: 'EFL Championship - Standings',
+  meta: [
+    { name: 'description', content: 'Developed using Nuxt4 and Tailwind.' },
+  ],
   link: [
     {
       rel: 'stylesheet',
