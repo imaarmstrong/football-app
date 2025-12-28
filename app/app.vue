@@ -1,4 +1,6 @@
 <script setup>
+import { SpeedInsights } from "@vercel/speed-insights/nuxt"
+import { Analytics } from '@vercel/analytics/nuxt'
 import { ref, computed } from 'vue'
 const config = useRuntimeConfig()
 
@@ -161,6 +163,8 @@ const leagueLogo = computed(() => {
       </section>
     </div>
   </div>
+  <SpeedInsights/>
+  <Analytics/>
 </template>
 
 <style>

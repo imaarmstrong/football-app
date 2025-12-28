@@ -6,7 +6,7 @@ export default defineNuxtConfig({
   devtools: { enabled: true },
   runtimeConfig:{
     public:{
-      apiKey: 'e86f6d33fcacdf009a42c7ab81ed10bb',
+      apiKey: process.env.FOOTBALL_API_KEY || '',
     },
   },
   css: ['./app/assets/css/main.css'],
